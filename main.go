@@ -27,7 +27,3 @@ func main() {
 	// Función
 	saludo(nombre)
 }
-// Función simple
-func saludo(nombre string) {
-	fmt.Println("Bienvenido,", nombre)
-}
